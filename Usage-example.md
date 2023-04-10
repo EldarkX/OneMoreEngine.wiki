@@ -1,1 +1,1 @@
-# Arcanoid game
+# Arkanoid game
